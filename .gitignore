@@ -1,0 +1,8 @@
+.lgd-nfy0
+music_based_blink_demo/song.mp3
+oled_display_project/bin
+oled_display_project/include
+oled_display_project/lib
+oled_display_project/lib64
+oled_display_project/pyvenv.cfg
+
